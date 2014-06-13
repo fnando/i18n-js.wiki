@@ -10,7 +10,7 @@ For example:
       		
 This tells i18n-js to create a translation file for each locale. If you do this you probably don't want to have `//= require i18n/translations` in your application manifest (as this includes all the translations).
 
-## Include in your page
+## Include them in your page
 
 In you page you need to include the particular translations you want to use by doing something like:
 
