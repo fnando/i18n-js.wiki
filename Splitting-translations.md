@@ -1,8 +1,8 @@
-Sometimes you might want to split your translations in different ways e.g. one for each locale. You can configure this in `config/i18n-js.yml`.
+Sometimes you might want to split your translations in different ways e.g. one for each locale.
 
 ## Configuration
 
-For example:
+You can configure this in `config/i18n-js.yml`. For example:
 
 	translations:
     		- file: "public/javascripts/i18n/%{locale}.js"
@@ -16,7 +16,7 @@ In you page you need to include the particular translations you want to use by d
 
 	<%= javascript_include_tag "/javascripts/i18n/#{I18n.locale}.js" %>
 	
-# Generate the translation
+## Generate the translation
 
 Now that `//= require i18n/translations` is not in the application manifest anymore the translations won't be generated automatically. You have two options to generate them:
 
